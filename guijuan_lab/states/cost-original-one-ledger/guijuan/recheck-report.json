@@ -1,0 +1,93 @@
+{
+  "all_ok": true,
+  "generated_at": "2026-12-01T13:30:00+00:00",
+  "items": [
+    {
+      "checks": [
+        {
+          "detail": "seq=1",
+          "name": "commit_seq_continuous",
+          "ok": true
+        },
+        {
+          "detail": "rfp:c52a3e8b8f89f8b8bfe1",
+          "name": "restore_fingerprint",
+          "ok": true
+        },
+        {
+          "detail": "连续位置 1..2 哈希链完整",
+          "name": "original_volume_hash_chain",
+          "ok": true
+        },
+        {
+          "detail": "original_volume.jsonl",
+          "name": "original_volume_present",
+          "ok": true
+        }
+      ],
+      "customer_confirmed": true,
+      "customer_confirmed_can_recheck": true,
+      "hander_count": 1,
+      "hander_summary": "周衡(P-10023)",
+      "handers": [
+        {
+          "identity": "P-10023",
+          "name": "周衡",
+          "role": "actual"
+        }
+      ],
+      "ok": true,
+      "origin_library": "临江师范学院图书馆",
+      "original_held": true,
+      "scope": "external_origin",
+      "target_cabinet": "外馆归还柜 B-02-07",
+      "txn_id": "TX-GJ-20261201-0001",
+      "volume_no": "JG-W-2025-1142"
+    },
+    {
+      "checks": [
+        {
+          "detail": "seq=2",
+          "name": "commit_seq_continuous",
+          "ok": true
+        },
+        {
+          "detail": "rfp:e973459da172a9e86570",
+          "name": "restore_fingerprint",
+          "ok": true
+        },
+        {
+          "detail": "连续位置 1..2 哈希链完整",
+          "name": "original_volume_hash_chain",
+          "ok": true
+        },
+        {
+          "detail": "original_volume.jsonl",
+          "name": "original_volume_present",
+          "ok": true
+        }
+      ],
+      "customer_confirmed": false,
+      "customer_confirmed_can_recheck": false,
+      "hander_count": 1,
+      "hander_summary": "吴岚(P-10566)",
+      "handers": [
+        {
+          "identity": "P-10566",
+          "name": "吴岚",
+          "role": "actual"
+        }
+      ],
+      "ok": true,
+      "origin_library": null,
+      "original_held": true,
+      "scope": "in_library",
+      "target_cabinet": "A-02-05",
+      "txn_id": "TX-GJ-20261201-0002",
+      "volume_no": "JG-N-2026-0211"
+    }
+  ],
+  "schema": "guijuan-recheck-report/v1",
+  "strategy": "original",
+  "total": 2
+}

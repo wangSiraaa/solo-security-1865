@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# 归卷登记台 CLI 包装：./guijuan <subcommand> [args...]
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m guijuan_desk.cli "$@"

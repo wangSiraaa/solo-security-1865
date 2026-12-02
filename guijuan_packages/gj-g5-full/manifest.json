@@ -1,0 +1,48 @@
+{
+  "schema": "museum-update-manifest/v1",
+  "order_id": "ORD-GJ-G5-001",
+  "generation": 5,
+  "package_version": "5.4.1",
+  "package_name": "第五代归卷读件机全款式组件（保外馆归还责任）",
+  "payload_root": "files",
+  "components": [
+    {
+      "name": "core",
+      "path": "system/core.bin",
+      "role": "system"
+    },
+    {
+      "name": "selftest",
+      "path": "system/selftest.bin",
+      "role": "system"
+    },
+    {
+      "name": "reader",
+      "path": "components/reader.pack",
+      "role": "companion"
+    },
+    {
+      "name": "archive-index",
+      "path": "components/archive-index.pack",
+      "role": "companion"
+    },
+    {
+      "name": "fonts",
+      "path": "components/fonts.pack",
+      "role": "companion"
+    },
+    {
+      "name": "receipt-codec",
+      "path": "codec/receipt_codec.py",
+      "role": "receipt-codec"
+    }
+  ],
+  "files": {
+    "system/core.bin": "sha256:41f059301fd8e7e51a305009d5eb52417d708440cfa8bd3795fc41a3aebdea12",
+    "system/selftest.bin": "sha256:6546fe79bc12970dffe9a090e95a875eca10072623f8cff575546b9a5d294dfb",
+    "components/reader.pack": "sha256:80bc1cc776092d840280411209e53297d3049b09a6f4a21d76c7c8865d7ff380",
+    "components/archive-index.pack": "sha256:f6c013e764387117c46b4f749f0bca01277eefe25a460e5a1b79a828a10bea17",
+    "components/fonts.pack": "sha256:214a39c685279b26ca85e50c15390908ef13423e79436e0fc4069b4773cb1e9d",
+    "codec/receipt_codec.py": "sha256:7ab81dec9b44a1ccc8dda1b48cc31e0eb07286a880b0720746056ca7f4b3eaa1"
+  }
+}

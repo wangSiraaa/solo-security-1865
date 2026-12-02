@@ -1,0 +1,19 @@
+{
+  "deadline_at": "2026-12-01T15:00:00+00:00",
+  "disk_quota_cells": 256,
+  "issued_at": "2026-12-01T13:30:00+00:00",
+  "issued_by": "校图书馆（馆方独立确定，非登记台自定）",
+  "note": "",
+  "require_original_txn_ids": [
+    "TX-GJ-20261201-0001",
+    "TX-GJ-20261201-0002"
+  ],
+  "require_signed_original": true,
+  "schema": "guijuan-library-policy/v1",
+  "switch_stop_budget_s": 2.0,
+  "transition_window_s": 300.0,
+  "urgent_volume_nos": [
+    "JG-W-2025-1142",
+    "JG-N-2026-0211"
+  ]
+}

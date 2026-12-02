@@ -1,0 +1,85 @@
+{
+  "_bridge": {
+    "recorded_at": "2026-12-01T23:25:56+00:00",
+    "returncode": 0,
+    "stderr_tail": "",
+    "stdout_tail": "{\"status\": \"success\", \"result\": \"/workspace/guijuan_lab/states/missing-original/guijuan/terminal-evidence/b-trial-g5-full.json\", \"elapsed_ms\": 3.782}\n",
+    "tag": "b-trial-g5-full"
+  },
+  "codec_format_id": "guijuan-receipt-v5",
+  "codec_format_name": "第五代归卷凭件旧格式（单人实交人+原借馆外馆责任）",
+  "codec_package_version": "5.4.1",
+  "component_hashes": {
+    "codec/receipt_codec.py": "sha256:7ab81dec9b44a1ccc8dda1b48cc31e0eb07286a880b0720746056ca7f4b3eaa1",
+    "components/archive-index.pack": "sha256:f6c013e764387117c46b4f749f0bca01277eefe25a460e5a1b79a828a10bea17",
+    "components/fonts.pack": "sha256:214a39c685279b26ca85e50c15390908ef13423e79436e0fc4069b4773cb1e9d",
+    "components/reader.pack": "sha256:80bc1cc776092d840280411209e53297d3049b09a6f4a21d76c7c8865d7ff380",
+    "system/core.bin": "sha256:41f059301fd8e7e51a305009d5eb52417d708440cfa8bd3795fc41a3aebdea12",
+    "system/selftest.bin": "sha256:6546fe79bc12970dffe9a090e95a875eca10072623f8cff575546b9a5d294dfb"
+  },
+  "declared_capabilities": [
+    "single_hander",
+    "origin_library",
+    "external_return",
+    "signed_original",
+    "old_numbering"
+  ],
+  "elapsed_ms": 3.782,
+  "finished_at": "2026-12-01T23:25:56.284+00:00",
+  "generation": 5,
+  "observed_capabilities": [
+    "single_hander",
+    "origin_library",
+    "external_return",
+    "signed_original",
+    "old_numbering"
+  ],
+  "package_id": "gj-g5-full",
+  "pid": 643,
+  "probe_mode": "trial",
+  "python": "3.11.2",
+  "schema": "guijuan-real-trial-probe/v1",
+  "slot_dir": "/workspace/guijuan_lab/states/missing-original/slots/GJ1/b",
+  "started_at": "2026-12-01T23:25:56.280+00:00",
+  "status": "success",
+  "style_results": {
+    "external": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "multi": {
+      "detail": "本代合法记录款式无法表达",
+      "missing": [
+        "multi_hander"
+      ],
+      "roundtrip_ok": false,
+      "supported": false
+    },
+    "numbering": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "origin": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "original_missing": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "single": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    }
+  }
+}

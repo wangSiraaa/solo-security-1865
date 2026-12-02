@@ -90,7 +90,7 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
 - 已经见到的失败: 无
 
 ## 历次试启动/恢复回执
-- R-M2-0002 班0 b槽 第6代 boot_self_check=pass (sig ef60033e3bcf…)；验收用第一次试启，回执由模拟设备签名
+- R-M2-0002 班0 b槽 第6代 boot_self_check=pass (sig 4aea390ae5e5…)；验收用第一次试启，回执由模拟设备签名
 
 ## 班次时间线
 - 班0 #3 [install_verified] 安装单 TICKET-M2-G6-001 的字节、代次、组件清单和批准摘要核对通过。
@@ -173,8 +173,8 @@ M3  丙机  第六代已切为试启槽，等待开机自检  a:5代  b  5  未�
   - 班0 b槽/第6代 回执 R-M3-0003: 只让丙机试启外设探针失败
 
 ## 历次试启动/恢复回执
-- R-M3-0003 班0 b槽 第6代 boot_self_check=fail (sig bd7d23ad23e7…)；只让丙机试启外设探针失败
-- R-M3-0004 班0 a槽 第5代 recovery_self_check=pass (sig bd70ba816e80…)；控制器切回旧槽后的恢复自检
+- R-M3-0003 班0 b槽 第6代 boot_self_check=fail (sig eb47f2f24c36…)；只让丙机试启外设探针失败
+- R-M3-0004 班0 a槽 第5代 recovery_self_check=pass (sig 1acdfcab6fbb…)；控制器切回旧槽后的恢复自检
 
 ## 班次时间线
 - 班0 #8 [install_rejected] 安装单 TICKET-M3-G6-001 在核对阶段停止，未写槽、未切换：配套字节未获准: components/reader.pack: expected=sha256:3cd4bbcf18c7155619a2eebd55db1f6692934ab1f338c01566dca803f982b329, actual=sha256:71fa674ee2a134b894765f3b79b67f7682c72f7c2b03a869551c169e7ce50e9a
@@ -207,8 +207,8 @@ M3  丙机  第六代已切为试启槽，等待开机自检  a:5代  b  5  未�
   - 班0 b槽/第6代 回执 R-M3-0003: 只让丙机试启外设探针失败
 
 ## 历次试启动/恢复回执
-- R-M3-0003 班0 b槽 第6代 boot_self_check=fail (sig bd7d23ad23e7…)；只让丙机试启外设探针失败
-- R-M3-0004 班0 a槽 第5代 recovery_self_check=pass (sig bd70ba816e80…)；控制器切回旧槽后的恢复自检
+- R-M3-0003 班0 b槽 第6代 boot_self_check=fail (sig eb47f2f24c36…)；只让丙机试启外设探针失败
+- R-M3-0004 班0 a槽 第5代 recovery_self_check=pass (sig 1acdfcab6fbb…)；控制器切回旧槽后的恢复自检
 
 ## 班次时间线
 - 班0 #8 [install_rejected] 安装单 TICKET-M3-G6-001 在核对阶段停止，未写槽、未切换：配套字节未获准: components/reader.pack: expected=sha256:3cd4bbcf18c7155619a2eebd55db1f6692934ab1f338c01566dca803f982b329, actual=sha256:71fa674ee2a134b894765f3b79b67f7682c72f7c2b03a869551c169e7ce50e9a
@@ -281,7 +281,7 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
 - 已经见到的失败: 无
 
 ## 历次试启动/恢复回执
-- R-M2-0002 班0 b槽 第6代 boot_self_check=pass (sig b0d90db86048…)；掉电恢复后的试启
+- R-M2-0002 班0 b槽 第6代 boot_self_check=pass (sig 2c10b81eafea…)；掉电恢复后的试启
 
 ## 班次时间线
 - 班0 #3 [install_verified] 安装单 TICKET-M2-G6-001 的字节、代次、组件清单和批准摘要核对通过。

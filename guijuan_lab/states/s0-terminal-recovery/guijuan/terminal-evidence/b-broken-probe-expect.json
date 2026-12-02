@@ -1,0 +1,13 @@
+{
+  "codec_relpath": "codec/receipt_codec.py",
+  "file_digests": {
+    "codec/receipt_codec.py": "sha256:9b4c4d1593ee86193d28880d48755110b5e61dfd74f7e38ea2fbc3a26a4e61a4",
+    "components/archive-index.pack": "sha256:d3c764a841a5055127c5a0f6ce9e6291ae2d9f0df07b2bb65df57a3a1b30cdcb",
+    "components/fonts.pack": "sha256:6ebf3d878ddd655421a76dc14c6599612afd3c0f7870f5e4fa377eeacb5d9ac0",
+    "components/reader.pack": "sha256:ebbf70b09e341f08b88eb6cc49d1ecbddfb30a0498ad122597c192f1e171701e",
+    "system/core.bin": "sha256:5390870603f6be3353517a0c5ede5ca8a7a1ddc6372dbac05b2a28d6049a40f5",
+    "system/selftest.bin": "sha256:7a5cbf7ee08ba0519d1fac7c023a684a5cecdd883ed594b269e6255e0c730764"
+  },
+  "generation": 5,
+  "package_id": null
+}

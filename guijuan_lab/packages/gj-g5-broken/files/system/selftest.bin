@@ -1,0 +1,2 @@
+simulated self-test descriptor for gj-g5-broken 5.4.1-broken
+checks=hash-tree,real-codec-probe,style-roundtrip

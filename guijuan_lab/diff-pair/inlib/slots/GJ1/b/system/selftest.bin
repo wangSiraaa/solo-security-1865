@@ -1,0 +1,2 @@
+simulated self-test descriptor for gj-g5-inlib 5.0.9-inlib
+checks=hash-tree,real-codec-probe,style-roundtrip

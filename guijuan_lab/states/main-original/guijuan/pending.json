@@ -1,0 +1,28 @@
+{
+  "TX-GJ-20261201-0002": {
+    "core": {
+      "customer_confirmed": false,
+      "handers": [
+        {
+          "identity": "P-11087",
+          "name": "林晓",
+          "role": "co"
+        },
+        {
+          "identity": "P-11204",
+          "name": "陈默",
+          "role": "co"
+        }
+      ],
+      "note": "两位共同交出人联名；夜班尚未受理",
+      "origin_library": null,
+      "original_held": true,
+      "scope": "in_library",
+      "target_cabinet": "A-01-03",
+      "txn_id": "TX-GJ-20261201-0002",
+      "volume_no": "JG-X-2026-0307"
+    },
+    "strategy": "original",
+    "submitted_at": "2026-12-01T13:30:00+00:00"
+  }
+}

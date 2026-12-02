@@ -1,0 +1,13 @@
+{
+  "codec_relpath": "codec/receipt_codec.py",
+  "file_digests": {
+    "codec/receipt_codec.py": "sha256:6d16ea97dc707c7227663d0b23a402ad20d1f38b15b47ea02cb800f25012c48c",
+    "components/archive-index.pack": "sha256:c93daf703e0c21dfc406b7e668599cc73e17e057eb46d9a9b88c07ced255335a",
+    "components/fonts.pack": "sha256:7859f4c779c700124919a2efcb2bb8f0a580cc11ac6495eaf59edbf4eaede563",
+    "components/reader.pack": "sha256:b7bfbff29f2b7087d23873d5665cd1eb0da96adb04b5771c87ccd92dabb4e5f3",
+    "system/core.bin": "sha256:8f5b5321589f3a9a0de4820453d47ad77b3834a09ce8673f914fa0e1753abd78",
+    "system/selftest.bin": "sha256:2f746c64db7c5b70952447ba13c6f3c256fd3afa6d92e995088b5498b6e031e5"
+  },
+  "generation": 5,
+  "package_id": "gj-g5-inlib"
+}

@@ -1,0 +1,395 @@
+{
+  "clock": {
+    "deadline_shift": 3,
+    "note": "归卷登记台演练固定起点：A 槽第六代在役，B 槽备第五代",
+    "retired_generation": 5,
+    "shift": 0
+  },
+  "created_at_shift": 0,
+  "events": [
+    {
+      "at": "2026-12-01T13:30:00+00:00",
+      "details": {},
+      "kind": "guijuan_desk_init",
+      "machine": "GJ1",
+      "message": "夜班归卷登记台接入读件机 GJ1（GJ-READER-0001）；复用双槽验包、签名试启回执与失败回槽能力。",
+      "seq": 1,
+      "shift": 0
+    },
+    {
+      "at": "2026-12-01T13:30:00+00:00",
+      "details": {
+        "probe_status": "success",
+        "probe_tag": "a-boot-gen6",
+        "receipt_id": "R-GJ1-0001"
+      },
+      "kind": "guijuan_current_boot",
+      "machine": "GJ1",
+      "message": "启机凭条登记：A 槽第六代 gj-g6-full 实际接班；探针状态=success，可表达款式=single_hander,multi_hander,origin_library,external_return,signed_original,old_numbering。",
+      "seq": 2,
+      "shift": 0
+    },
+    {
+      "at": "2026-12-01T13:30:00+00:00",
+      "details": {
+        "observed_capabilities": [
+          "single_hander",
+          "origin_library",
+          "external_return",
+          "signed_original",
+          "old_numbering"
+        ],
+        "probe_status": "success",
+        "probe_tag": "b-trial-g5-full",
+        "receipt_id": "R-GJ1-0002",
+        "style_results": {
+          "external": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "multi": {
+            "detail": "本代合法记录款式无法表达",
+            "missing": [
+              "multi_hander"
+            ],
+            "roundtrip_ok": false,
+            "supported": false
+          },
+          "numbering": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "origin": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "original_missing": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "single": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          }
+        },
+        "variant": "gj-g5-full"
+      },
+      "kind": "guijuan_fallback_trial",
+      "machine": "GJ1",
+      "message": "B 槽预备版本 gj-g5-full 完成真实试启：探针=success，实测可表达款式=[single_hander,origin_library,external_return,signed_original,old_numbering]；未改动 A 槽现役。",
+      "seq": 3,
+      "shift": 0
+    },
+    {
+      "at": "2026-12-01T13:30:00+00:00",
+      "details": {
+        "generation": 5,
+        "receipt_id": "R-GJ1-0003",
+        "slot": "b"
+      },
+      "kind": "boot_pass",
+      "machine": "GJ1",
+      "message": "第 5 代在 b 槽自检通过（连续合格 2 次）。",
+      "seq": 4,
+      "shift": 0
+    },
+    {
+      "at": "2026-12-01T13:30:00+00:00",
+      "details": {
+        "generation": 5,
+        "rollback_slot": "a"
+      },
+      "kind": "takeover_registered",
+      "machine": "GJ1",
+      "message": "非现役 b 槽开机合格，已登记第 5 代接班；旧 a 槽保留为原地回退。",
+      "seq": 5,
+      "shift": 0
+    }
+  ],
+  "machines": {
+    "GJ1": {
+      "active_slot": "b",
+      "bridge_burned": false,
+      "committed_generation": null,
+      "consecutive_good": 2,
+      "decision": null,
+      "device_secret": "a099a4703c066fe8eebc7442217a19368c5f7593e76a34e975444ebbe4fd4746",
+      "failures": [],
+      "field_operations": [],
+      "id": "GJ1",
+      "label": "夜班归卷读件机（一号）",
+      "last_boot": {
+        "generation": 5,
+        "receipt_id": "R-GJ1-0003",
+        "result": "pass",
+        "shift": 0,
+        "slot": "b"
+      },
+      "min_boot_generation": 5,
+      "receipts": [
+        {
+          "checks": [
+            {
+              "name": "package-hash-tree",
+              "result": "pass"
+            },
+            {
+              "name": "real-codec-trial",
+              "result": "pass"
+            },
+            {
+              "name": "style-single",
+              "result": "pass"
+            },
+            {
+              "name": "style-multi",
+              "result": "pass"
+            },
+            {
+              "name": "style-origin",
+              "result": "pass"
+            },
+            {
+              "name": "style-external",
+              "result": "pass"
+            },
+            {
+              "name": "style-original_missing",
+              "result": "pass"
+            },
+            {
+              "name": "style-numbering",
+              "result": "pass"
+            }
+          ],
+          "device_serial": "GJ-READER-0001",
+          "generation": 6,
+          "kind": "boot_self_check",
+          "machine": "GJ1",
+          "note": "夜班启机凭条：A 槽第六代归卷全款式组件实际接班；真实探针执行槽内 codec 并完成款式往返",
+          "order_id": "ORD-GJ-G6-001",
+          "package_set_digest": "sha256:219f29cea6f50fddf7d1a06b87e97c1b4843c8897c8358f6b5cf5466b16848eb",
+          "receipt_id": "R-GJ1-0001",
+          "result": "pass",
+          "schema": "museum-boot-receipt/v1",
+          "shift": 0,
+          "signature": "7b51ec75a778af313b36bb999b5a14bc4c7a81a702ed367364080c4fba79b318",
+          "slot": "a"
+        },
+        {
+          "checks": [
+            {
+              "name": "package-hash-tree",
+              "result": "pass"
+            },
+            {
+              "name": "real-codec-trial",
+              "result": "pass"
+            },
+            {
+              "name": "style-single",
+              "result": "pass"
+            },
+            {
+              "name": "style-multi",
+              "result": "unsupported"
+            },
+            {
+              "name": "style-origin",
+              "result": "pass"
+            },
+            {
+              "name": "style-external",
+              "result": "pass"
+            },
+            {
+              "name": "style-original_missing",
+              "result": "pass"
+            },
+            {
+              "name": "style-numbering",
+              "result": "pass"
+            }
+          ],
+          "device_serial": "GJ-READER-0001",
+          "generation": 5,
+          "kind": "trial",
+          "machine": "GJ1",
+          "note": "退路槽真实试启回执：gj-g5-full；探针证据 b-trial-g5-full.json；组件实跑状态=success",
+          "order_id": "ORD-GJ-G5-001",
+          "package_set_digest": "sha256:05e30ec47af954c58594b7e407dc6ab5b5a046502726a7c8f770409f4b90fd3b",
+          "receipt_id": "R-GJ1-0002",
+          "result": "pass",
+          "schema": "museum-boot-receipt/v1",
+          "shift": 0,
+          "signature": "92b60a41c875a28ec685ba75ce7c6af89c73cb9eeb714ed5adcff66150fc8636",
+          "slot": "b"
+        },
+        {
+          "checks": [
+            {
+              "name": "hash-tree",
+              "result": "pass"
+            },
+            {
+              "name": "peripheral-probe",
+              "result": "pass"
+            },
+            {
+              "name": "archive-service",
+              "result": "pass"
+            }
+          ],
+          "device_serial": "GJ-READER-0001",
+          "generation": 5,
+          "kind": "boot_self_check",
+          "machine": "GJ1",
+          "note": "按馆方闸门签发的收尾条 SW-GJ1-20261201T133000Z 执行切回；切后由登记台真实读回复核",
+          "order_id": "ORD-GJ-G5-001",
+          "package_set_digest": "sha256:05e30ec47af954c58594b7e407dc6ab5b5a046502726a7c8f770409f4b90fd3b",
+          "receipt_id": "R-GJ1-0003",
+          "result": "pass",
+          "schema": "museum-boot-receipt/v1",
+          "shift": 0,
+          "signature": "36d852746c36baae6c5b4630e5ca34517978bc344b0e80eb88afaccf84de0265",
+          "slot": "b"
+        }
+      ],
+      "rollback_conditions": {
+        "contract": "guijuan-night-desk-rollback-to-current-gen6",
+        "human": "B 槽退路试启失败时，控制器按既有状态机自动回到完好的 A 槽第六代。",
+        "old_generation": 6,
+        "old_slot": "a",
+        "old_slot_must_be": "good"
+      },
+      "rollback_slot": "a",
+      "serial": "GJ-READER-0001",
+      "slots": {
+        "a": {
+          "approved": true,
+          "codec_relpath": "codec/receipt_codec.py",
+          "components": [
+            {
+              "name": "core",
+              "path": "system/core.bin",
+              "role": "system"
+            },
+            {
+              "name": "selftest",
+              "path": "system/selftest.bin",
+              "role": "system"
+            },
+            {
+              "name": "reader",
+              "path": "components/reader.pack",
+              "role": "companion"
+            },
+            {
+              "name": "archive-index",
+              "path": "components/archive-index.pack",
+              "role": "companion"
+            },
+            {
+              "name": "fonts",
+              "path": "components/fonts.pack",
+              "role": "companion"
+            },
+            {
+              "name": "receipt-codec",
+              "path": "codec/receipt_codec.py",
+              "role": "receipt-codec"
+            }
+          ],
+          "file_digests": {
+            "codec/receipt_codec.py": "sha256:dadbeeca3c14b54c21a4f4af62bf36941d0d53a654e6b73294475e6dc40e07e2",
+            "components/archive-index.pack": "sha256:ba48930cad8c4a11948be2a9d5bc56a619b827f6bbde11e05d6fa0b5420048b5",
+            "components/fonts.pack": "sha256:453618fa339abbe04efce27aac0b4f81e6754549ad741e1caaa5d41e8598ecc7",
+            "components/reader.pack": "sha256:b2b6ad2d0a4610267bf6a71793ee799c1ac679cdece4e1cfab5f74e5f5c16bcd",
+            "system/core.bin": "sha256:3df5b1cf521bfcb0e4835ba97a337d9f7f98d419f6945e5b4c61f8b114ac9e75",
+            "system/selftest.bin": "sha256:2a0494e643458113a35d439f3dd434dc44211d95b2a8aa4b573f03d4fe0222ac"
+          },
+          "generation": 6,
+          "last_result": "pass",
+          "order_id": "ORD-GJ-G6-001",
+          "package_id": "gj-g6-full",
+          "package_name": "第六代归卷读件机全款式组件",
+          "package_version": "6.2.0",
+          "set_digest": "sha256:219f29cea6f50fddf7d1a06b87e97c1b4843c8897c8358f6b5cf5466b16848eb",
+          "status": "good",
+          "written_shift": 0
+        },
+        "b": {
+          "approved": true,
+          "codec_relpath": "codec/receipt_codec.py",
+          "components": [
+            {
+              "name": "core",
+              "path": "system/core.bin",
+              "role": "system"
+            },
+            {
+              "name": "selftest",
+              "path": "system/selftest.bin",
+              "role": "system"
+            },
+            {
+              "name": "reader",
+              "path": "components/reader.pack",
+              "role": "companion"
+            },
+            {
+              "name": "archive-index",
+              "path": "components/archive-index.pack",
+              "role": "companion"
+            },
+            {
+              "name": "fonts",
+              "path": "components/fonts.pack",
+              "role": "companion"
+            },
+            {
+              "name": "receipt-codec",
+              "path": "codec/receipt_codec.py",
+              "role": "receipt-codec"
+            }
+          ],
+          "file_digests": {
+            "codec/receipt_codec.py": "sha256:7ab81dec9b44a1ccc8dda1b48cc31e0eb07286a880b0720746056ca7f4b3eaa1",
+            "components/archive-index.pack": "sha256:f6c013e764387117c46b4f749f0bca01277eefe25a460e5a1b79a828a10bea17",
+            "components/fonts.pack": "sha256:214a39c685279b26ca85e50c15390908ef13423e79436e0fc4069b4773cb1e9d",
+            "components/reader.pack": "sha256:80bc1cc776092d840280411209e53297d3049b09a6f4a21d76c7c8865d7ff380",
+            "system/core.bin": "sha256:41f059301fd8e7e51a305009d5eb52417d708440cfa8bd3795fc41a3aebdea12",
+            "system/selftest.bin": "sha256:6546fe79bc12970dffe9a090e95a875eca10072623f8cff575546b9a5d294dfb"
+          },
+          "generation": 5,
+          "last_result": "pass",
+          "last_self_check_shift": 0,
+          "order_id": "ORD-GJ-G5-001",
+          "package_id": "gj-g5-full",
+          "package_name": "第五代归卷读件机全款式组件（保外馆归还责任）",
+          "package_version": "5.4.1",
+          "set_digest": "sha256:05e30ec47af954c58594b7e407dc6ab5b5a046502726a7c8f770409f4b90fd3b",
+          "status": "good",
+          "written_shift": 0
+        }
+      },
+      "state": "gen5_active",
+      "trial_slot": null
+    }
+  },
+  "next_event_seq": 6,
+  "next_receipt_seq": 4,
+  "orders": {},
+  "saved_at": "2026-12-01T13:30:00+00:00",
+  "schema": "museum-controller-state/v1"
+}

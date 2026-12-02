@@ -76,8 +76,8 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
 - 已经见到的失败: 无
 
 ## 历次试启动/恢复回执
-- R-M1-0001 班0 b槽 第6代 trial=pass (sig 105ef61970e0…)；起点前已见到的甲机第一次试启合格回执
-- R-M1-0002 班1 b槽 第6代 boot_self_check=pass (sig 82cc4b7feffb…)；甲机第二次自检：持续健康
+- R-M1-0001 班0 b槽 第6代 trial=pass (sig c7b957f8de73…)；起点前已见到的甲机第一次试启合格回执
+- R-M1-0002 班1 b槽 第6代 boot_self_check=pass (sig cb7b3e459eaa…)；甲机第二次自检：持续健康
 
 ## 班次时间线
 - 班0 #2 [trial_pass] 甲机第六代第一次试启自检通过，已登记接班；回旧版的桥仍在。
@@ -108,8 +108,8 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
   - 班1 由 maintainer-zhou 执行；5→6；理由: 两张连续合格真机回执，烧桥时机成熟
 
 ## 历次试启动/恢复回执
-- R-M1-0001 班0 b槽 第6代 trial=pass (sig 105ef61970e0…)；起点前已见到的甲机第一次试启合格回执
-- R-M1-0002 班1 b槽 第6代 boot_self_check=pass (sig 82cc4b7feffb…)；甲机第二次自检：持续健康
+- R-M1-0001 班0 b槽 第6代 trial=pass (sig c7b957f8de73…)；起点前已见到的甲机第一次试启合格回执
+- R-M1-0002 班1 b槽 第6代 boot_self_check=pass (sig cb7b3e459eaa…)；甲机第二次自检：持续健康
 
 ## 班次时间线
 - 班0 #2 [trial_pass] 甲机第六代第一次试启自检通过，已登记接班；回旧版的桥仍在。
@@ -164,7 +164,7 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
   - 班1 staff-lin: read-archive-card CARD-1042（field-ops-v5）
 
 ## 历次试启动/恢复回执
-- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig f26716f10532…)；乙机第一次试启合格
+- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig c826370d171c…)；乙机第一次试启合格
 
 ## 班次时间线
 - 班1 #4 [field_operation] 按旧合同 field-ops-v5 接受现场操作：read-archive-card CARD-1042
@@ -214,8 +214,8 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
   - 班1 staff-lin: read-archive-card CARD-1042（field-ops-v5）
 
 ## 历次试启动/恢复回执
-- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig f26716f10532…)；乙机第一次试启合格
-- R-M2-0004 班2 b槽 第6代 boot_self_check=pass (sig 432e3e1420f8…)；乙机第二次自检合格
+- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig c826370d171c…)；乙机第一次试启合格
+- R-M2-0004 班2 b槽 第6代 boot_self_check=pass (sig 8731f6d6f306…)；乙机第二次自检合格
 
 ## 班次时间线
 - 班1 #4 [field_operation] 按旧合同 field-ops-v5 接受现场操作：read-archive-card CARD-1042
@@ -252,8 +252,8 @@ M3  丙机  第五代运行中（未烧桥，可回退）  a:5代  -  5  未烧 
   - 班1 staff-lin: read-archive-card CARD-1042（field-ops-v5）
 
 ## 历次试启动/恢复回执
-- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig f26716f10532…)；乙机第一次试启合格
-- R-M2-0004 班2 b槽 第6代 boot_self_check=pass (sig 432e3e1420f8…)；乙机第二次自检合格
+- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig c826370d171c…)；乙机第一次试启合格
+- R-M2-0004 班2 b槽 第6代 boot_self_check=pass (sig 8731f6d6f306…)；乙机第二次自检合格
 
 ## 班次时间线
 - 班1 #4 [field_operation] 按旧合同 field-ops-v5 接受现场操作：read-archive-card CARD-1042
@@ -303,7 +303,7 @@ M3  丙机  第六代已切为试启槽，等待开机自检  a:5代  b  5  未�
 - 已经见到的失败: 无
 
 ## 历次试启动/恢复回执
-- R-M3-0005 班2 b槽 第6代 boot_self_check=pass (sig f051098468c2…)；丙机第一次试启合格
+- R-M3-0005 班2 b槽 第6代 boot_self_check=pass (sig d6222adb8477…)；丙机第一次试启合格
 
 ## 班次时间线
 - 班2 #16 [install_verified] 安装单 TICKET-M3-G6-001 的字节、代次、组件清单和批准摘要核对通过。
@@ -349,8 +349,8 @@ M3  丙机  第六代已接班但未烧桥；后续失败仍可回退第五代  
 - 已经见到的失败: 无
 
 ## 历次试启动/恢复回执
-- R-M3-0005 班2 b槽 第6代 boot_self_check=pass (sig f051098468c2…)；丙机第一次试启合格
-- R-M3-0006 班3 b槽 第6代 boot_self_check=pass (sig 4e4eac5ca155…)；丙机第二次自检仍健康
+- R-M3-0005 班2 b槽 第6代 boot_self_check=pass (sig d6222adb8477…)；丙机第一次试启合格
+- R-M3-0006 班3 b槽 第6代 boot_self_check=pass (sig f98193e511a9…)；丙机第二次自检仍健康
 
 ## 班次时间线
 - 班2 #16 [install_verified] 安装单 TICKET-M3-G6-001 的字节、代次、组件清单和批准摘要核对通过。
@@ -447,8 +447,8 @@ M3  丙机  第六代已永久承诺；最低代次已提高，不能回第五�
   - 班1 由 maintainer-zhou 执行；5→6；理由: 两张连续合格真机回执，烧桥时机成熟
 
 ## 历次试启动/恢复回执
-- R-M1-0001 班0 b槽 第6代 trial=pass (sig 105ef61970e0…)；起点前已见到的甲机第一次试启合格回执
-- R-M1-0002 班1 b槽 第6代 boot_self_check=pass (sig 82cc4b7feffb…)；甲机第二次自检：持续健康
+- R-M1-0001 班0 b槽 第6代 trial=pass (sig c7b957f8de73…)；起点前已见到的甲机第一次试启合格回执
+- R-M1-0002 班1 b槽 第6代 boot_self_check=pass (sig cb7b3e459eaa…)；甲机第二次自检：持续健康
 
 ## 班次时间线
 - 班0 #2 [trial_pass] 甲机第六代第一次试启自检通过，已登记接班；回旧版的桥仍在。
@@ -475,8 +475,8 @@ M3  丙机  第六代已永久承诺；最低代次已提高，不能回第五�
   - 班1 staff-lin: read-archive-card CARD-1042（field-ops-v5）
 
 ## 历次试启动/恢复回执
-- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig f26716f10532…)；乙机第一次试启合格
-- R-M2-0004 班2 b槽 第6代 boot_self_check=pass (sig 432e3e1420f8…)；乙机第二次自检合格
+- R-M2-0003 班1 b槽 第6代 boot_self_check=pass (sig c826370d171c…)；乙机第一次试启合格
+- R-M2-0004 班2 b槽 第6代 boot_self_check=pass (sig 8731f6d6f306…)；乙机第二次自检合格
 
 ## 班次时间线
 - 班1 #4 [field_operation] 按旧合同 field-ops-v5 接受现场操作：read-archive-card CARD-1042
@@ -507,8 +507,8 @@ M3  丙机  第六代已永久承诺；最低代次已提高，不能回第五�
   - 班3 由 deadline-policy 执行；5→6；理由: 到班点后，获准且最近自检合格的新系统不得继续停在试装，策略自动作出代次承诺
 
 ## 历次试启动/恢复回执
-- R-M3-0005 班2 b槽 第6代 boot_self_check=pass (sig f051098468c2…)；丙机第一次试启合格
-- R-M3-0006 班3 b槽 第6代 boot_self_check=pass (sig 4e4eac5ca155…)；丙机第二次自检仍健康
+- R-M3-0005 班2 b槽 第6代 boot_self_check=pass (sig d6222adb8477…)；丙机第一次试启合格
+- R-M3-0006 班3 b槽 第6代 boot_self_check=pass (sig f98193e511a9…)；丙机第二次自检仍健康
 
 ## 班次时间线
 - 班2 #16 [install_verified] 安装单 TICKET-M3-G6-001 的字节、代次、组件清单和批准摘要核对通过。

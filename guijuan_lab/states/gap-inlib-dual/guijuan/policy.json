@@ -1,0 +1,15 @@
+{
+  "deadline_at": "2026-12-01T15:00:00+00:00",
+  "disk_quota_cells": 256,
+  "issued_at": "2026-12-01T13:30:00+00:00",
+  "issued_by": "校图书馆（馆方独立确定，非登记台自定）",
+  "note": "馆方独立确定：23:00 前必须转到备用位；过渡期留盘 256 格；JG-W-2025-1142 立即收讫（主演练与缺口替代演练使用同一份政策）",
+  "require_original_txn_ids": [],
+  "require_signed_original": true,
+  "schema": "guijuan-library-policy/v1",
+  "switch_stop_budget_s": 2.0,
+  "transition_window_s": 300.0,
+  "urgent_volume_nos": [
+    "JG-W-2025-1142"
+  ]
+}

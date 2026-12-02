@@ -1,0 +1,346 @@
+{
+  "active_slot_before": "a",
+  "checks": [
+    {
+      "blocking": true,
+      "code": "current_boot_receipt",
+      "detail": "现役 a 槽第6代 回执 R-GJ1-0001 签名=有效，整套摘要绑定=一致，槽内字节重算=相符",
+      "evidence": {
+        "digest_bound": true,
+        "receipt_id": "R-GJ1-0001",
+        "rehash_match": true,
+        "signature_valid": true
+      },
+      "ok": true,
+      "title": "现役组件可由启机凭条+确切装件互证"
+    },
+    {
+      "blocking": true,
+      "code": "target_slot_installed",
+      "detail": "包=gj-g5-full 代次=5 版本=5.4.1 组件数=6；槽内字节重算相符",
+      "evidence": {
+        "package_id": "gj-g5-full",
+        "rehash_match": true,
+        "set_digest": "sha256:05e30ec47af954c58594b7e407dc6ab5b5a046502726a7c8f770409f4b90fd3b",
+        "version": "5.4.1"
+      },
+      "ok": true,
+      "title": "目标槽 b 确切装件哈希相符"
+    },
+    {
+      "blocking": true,
+      "code": "target_real_trial",
+      "detail": "试启回执 R-GJ1-0002（trial）签名=有效，回执整套摘要与槽内装件一致",
+      "evidence": {
+        "digest_bound": true,
+        "receipt_id": "R-GJ1-0002",
+        "signature_valid": true
+      },
+      "ok": true,
+      "title": "目标位退路真试启回执真实且绑定本套字节"
+    },
+    {
+      "blocking": true,
+      "code": "target_probe_evidence",
+      "detail": "证据 b-trial-g5-full：codec=guijuan-receipt-v5 状态=success 耗时=4.168ms；实测可表达款式=[single_hander,origin_library,external_return,signed_original,old_numbering]",
+      "evidence": {
+        "codec_format_id": "guijuan-receipt-v5",
+        "style_results": {
+          "external": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "multi": {
+            "detail": "本代合法记录款式无法表达",
+            "missing": [
+              "multi_hander"
+            ],
+            "roundtrip_ok": false,
+            "supported": false
+          },
+          "numbering": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "origin": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "original_missing": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          },
+          "single": {
+            "detail": "ok",
+            "missing": [],
+            "roundtrip_ok": true,
+            "supported": true
+          }
+        },
+        "tag": "b-trial-g5-full"
+      },
+      "ok": true,
+      "title": "目标位真实探针实跑成功"
+    },
+    {
+      "blocking": true,
+      "code": "target_codec_loadable",
+      "detail": "已加载 guijuan-receipt-v5 (5.4.1)",
+      "ok": true,
+      "title": "目标槽 codec 可从确切装件加载"
+    },
+    {
+      "blocking": true,
+      "code": "library_deadline",
+      "detail": "当前 2026-12-01T13:30:00+00:00；馆方要求下一班最迟 2026-12-01T15:00:00+00:00 转到备用位；未逾时",
+      "ok": true,
+      "title": "馆方最迟转位时刻"
+    },
+    {
+      "blocking": true,
+      "code": "disk_quota",
+      "detail": "办法=dual；常驻账占用 11 格：第六代主账=6格(1293B)；第五代直读副账=5格(1153B)；馆方额度 19 格；在额度内",
+      "evidence": {
+        "quota_cells": 19,
+        "usage": {
+          "accounts": [
+            {
+              "bytes": 1293,
+              "cells": 6,
+              "label": "第六代主账",
+              "name": "primary_v6.json"
+            },
+            {
+              "bytes": 1153,
+              "cells": 5,
+              "label": "第五代直读副账",
+              "name": "fallback_v5.json"
+            }
+          ],
+          "consistency_bytes": 702,
+          "resident_bytes": 2446,
+          "resident_cells": 11,
+          "strategy": "dual"
+        }
+      },
+      "ok": true,
+      "title": "过渡期留盘额度（按所选办法核）"
+    },
+    {
+      "blocking": true,
+      "code": "urgent_received",
+      "detail": "急卷清单=['JG-W-2025-1142', 'JG-N-2026-0211']；全部已收讫",
+      "evidence": {
+        "received": {
+          "TX-GJ-20261201-0001": {
+            "by": "night-clerk",
+            "received_at": "2026-12-01T13:30:00+00:00",
+            "target_cabinet": "外馆归还柜 B-02-07",
+            "txn_id": "TX-GJ-20261201-0001",
+            "volume_no": "JG-W-2025-1142"
+          },
+          "TX-GJ-20261201-0002": {
+            "by": "night-clerk",
+            "received_at": "2026-12-01T13:30:00+00:00",
+            "target_cabinet": "A-02-05",
+            "txn_id": "TX-GJ-20261201-0002",
+            "volume_no": "JG-N-2026-0211"
+          }
+        },
+        "urgent": [
+          "JG-W-2025-1142",
+          "JG-N-2026-0211"
+        ]
+      },
+      "ok": true,
+      "title": "馆方指定当前必须立即收讫的卷全部收讫"
+    },
+    {
+      "blocking": true,
+      "code": "signed_original",
+      "detail": "所有应保留案件的签收原件均已取到在档",
+      "evidence": {
+        "missing": []
+      },
+      "ok": true,
+      "title": "馆方要求保留的签收原件均已在档"
+    },
+    {
+      "blocking": true,
+      "code": "style_coverage",
+      "detail": "全部 2 笔凭件所需款式均可由目标 codec 表达",
+      "evidence": {
+        "gaps": [],
+        "target_format": "guijuan-receipt-v5"
+      },
+      "ok": true,
+      "title": "目标读件机可完整表达全部获准归卷款式"
+    },
+    {
+      "blocking": true,
+      "code": "full_restore_readback",
+      "detail": "路线=target_direct_read_v5_ledger；真实处理 2 笔，成功 2，失败 0；实测耗时 0.4038330225739628ms",
+      "evidence": {
+        "artifact": "guijuan/accounts/fallback_v5.json",
+        "chain_detail": "",
+        "chain_ok": null,
+        "elapsed_ms": 0.404,
+        "items": [
+          {
+            "expected_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+            "method": "target_codec_direct_read",
+            "ok": true,
+            "readback_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+            "target_format": "guijuan-receipt-v5",
+            "txn_id": "TX-GJ-20261201-0001"
+          },
+          {
+            "expected_fp": "rfp:e973459da172a9e86570",
+            "method": "target_codec_direct_read",
+            "ok": true,
+            "readback_fp": "rfp:e973459da172a9e86570",
+            "target_format": "guijuan-receipt-v5",
+            "txn_id": "TX-GJ-20261201-0002"
+          }
+        ],
+        "method": "target_direct_read_v5_ledger",
+        "ok": true,
+        "plan": {
+          "note": "办法一切位无需重组，目标槽直接读副账",
+          "reorg_required_s": 0.0
+        },
+        "strategy_key": "dual"
+      },
+      "ok": true,
+      "title": "目标机确能恢复全部获准归卷（真实读回/重组+指纹）"
+    },
+    {
+      "blocking": true,
+      "code": "old_numbering_still_works",
+      "detail": "目标格式 guijuan-receipt-v5 声明旧号通认；2 笔编号经真实往返保留",
+      "ok": true,
+      "title": "旧册号/事务号在目标格式仍通且逐字一致"
+    },
+    {
+      "blocking": true,
+      "code": "cutover_time_budget",
+      "detail": "办法一切位无需重组；目标槽直读副账+指纹核对实测 0.0004s，馆方极短停机限值 0.0001s；超限→应暂缓并收紧操作窗口",
+      "evidence": {
+        "measured_verify_s": 0.0004038330225739628,
+        "stop_budget_s": 0.0001
+      },
+      "ok": false,
+      "title": "切位时限/重组时间经实测满足馆方收紧后的限值"
+    }
+  ],
+  "committed": [
+    {
+      "customer_confirmed": true,
+      "hander_count": 1,
+      "hander_summary": "周衡(P-10023)",
+      "origin_library": "临江师范学院图书馆",
+      "original_held": true,
+      "restore_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+      "scope": "external_origin",
+      "txn_id": "TX-GJ-20261201-0001",
+      "volume_no": "JG-W-2025-1142"
+    },
+    {
+      "customer_confirmed": false,
+      "hander_count": 1,
+      "hander_summary": "吴岚(P-10566)",
+      "origin_library": null,
+      "original_held": true,
+      "restore_fp": "rfp:e973459da172a9e86570",
+      "scope": "in_library",
+      "txn_id": "TX-GJ-20261201-0002",
+      "volume_no": "JG-N-2026-0211"
+    }
+  ],
+  "committed_count": 2,
+  "eval_id": "EVAL-0001",
+  "evaluated_at": "2026-12-01T13:30:00+00:00",
+  "gap_records": [],
+  "machine_id": "GJ1",
+  "pending_not_accepted": [],
+  "policy": {
+    "deadline_at": "2026-12-01T15:00:00+00:00",
+    "disk_quota_cells": 19,
+    "issued_at": "2026-12-01T13:30:00+00:00",
+    "issued_by": "校图书馆（馆方独立确定，非登记台自定）",
+    "note": "验收收紧切位时限到 50ms；留盘保证两份常驻账",
+    "require_original_txn_ids": [],
+    "require_signed_original": true,
+    "schema": "guijuan-library-policy/v1",
+    "switch_stop_budget_s": 0.0001,
+    "transition_window_s": 300.0,
+    "urgent_volume_nos": [
+      "JG-W-2025-1142",
+      "JG-N-2026-0211"
+    ]
+  },
+  "ready": false,
+  "resource_usage": {
+    "accounts": [
+      {
+        "bytes": 1293,
+        "cells": 6,
+        "label": "第六代主账",
+        "name": "primary_v6.json"
+      },
+      {
+        "bytes": 1153,
+        "cells": 5,
+        "label": "第五代直读副账",
+        "name": "fallback_v5.json"
+      }
+    ],
+    "consistency_bytes": 702,
+    "resident_bytes": 2446,
+    "resident_cells": 11,
+    "strategy": "dual"
+  },
+  "restore_prepare": {
+    "artifact": "guijuan/accounts/fallback_v5.json",
+    "chain_detail": "",
+    "chain_ok": null,
+    "elapsed_ms": 0.404,
+    "items": [
+      {
+        "expected_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+        "method": "target_codec_direct_read",
+        "ok": true,
+        "readback_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+        "target_format": "guijuan-receipt-v5",
+        "txn_id": "TX-GJ-20261201-0001"
+      },
+      {
+        "expected_fp": "rfp:e973459da172a9e86570",
+        "method": "target_codec_direct_read",
+        "ok": true,
+        "readback_fp": "rfp:e973459da172a9e86570",
+        "target_format": "guijuan-receipt-v5",
+        "txn_id": "TX-GJ-20261201-0002"
+      }
+    ],
+    "method": "target_direct_read_v5_ledger",
+    "ok": true,
+    "plan": {
+      "note": "办法一切位无需重组，目标槽直接读副账",
+      "reorg_required_s": 0.0
+    },
+    "strategy_key": "dual"
+  },
+  "schema": "guijuan-cutover-evaluation/v1",
+  "strategy": "dual",
+  "target_slot": "b",
+  "verdict": "BLOCKED_NO_SLIP"
+}

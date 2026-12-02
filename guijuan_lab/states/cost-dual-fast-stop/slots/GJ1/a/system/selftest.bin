@@ -1,0 +1,2 @@
+simulated self-test descriptor for gj-g6-full 6.2.0
+checks=hash-tree,real-codec-probe,style-roundtrip

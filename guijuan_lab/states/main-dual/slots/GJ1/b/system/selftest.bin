@@ -1,0 +1,2 @@
+simulated self-test descriptor for gj-g5-full 5.4.1
+checks=hash-tree,real-codec-probe,style-roundtrip

@@ -1,0 +1,85 @@
+{
+  "_bridge": {
+    "recorded_at": "2026-12-01T23:25:55+00:00",
+    "returncode": 0,
+    "stderr_tail": "",
+    "stdout_tail": "{\"status\": \"success\", \"result\": \"/workspace/guijuan_lab/states/gap-inlib-dual/guijuan/terminal-evidence/a-boot-gen6.json\", \"elapsed_ms\": 4.465}\n",
+    "tag": "a-boot-gen6"
+  },
+  "codec_format_id": "guijuan-receipt-v6",
+  "codec_format_name": "第六代归卷凭件新格式（支持多位共同交出人）",
+  "codec_package_version": "6.2.0",
+  "component_hashes": {
+    "codec/receipt_codec.py": "sha256:dadbeeca3c14b54c21a4f4af62bf36941d0d53a654e6b73294475e6dc40e07e2",
+    "components/archive-index.pack": "sha256:ba48930cad8c4a11948be2a9d5bc56a619b827f6bbde11e05d6fa0b5420048b5",
+    "components/fonts.pack": "sha256:453618fa339abbe04efce27aac0b4f81e6754549ad741e1caaa5d41e8598ecc7",
+    "components/reader.pack": "sha256:b2b6ad2d0a4610267bf6a71793ee799c1ac679cdece4e1cfab5f74e5f5c16bcd",
+    "system/core.bin": "sha256:3df5b1cf521bfcb0e4835ba97a337d9f7f98d419f6945e5b4c61f8b114ac9e75",
+    "system/selftest.bin": "sha256:2a0494e643458113a35d439f3dd434dc44211d95b2a8aa4b573f03d4fe0222ac"
+  },
+  "declared_capabilities": [
+    "single_hander",
+    "multi_hander",
+    "origin_library",
+    "external_return",
+    "signed_original",
+    "old_numbering"
+  ],
+  "elapsed_ms": 4.465,
+  "finished_at": "2026-12-01T23:25:55.633+00:00",
+  "generation": 6,
+  "observed_capabilities": [
+    "single_hander",
+    "multi_hander",
+    "origin_library",
+    "external_return",
+    "signed_original",
+    "old_numbering"
+  ],
+  "package_id": "gj-g6-full",
+  "pid": 630,
+  "probe_mode": "boot",
+  "python": "3.11.2",
+  "schema": "guijuan-real-trial-probe/v1",
+  "slot_dir": "/workspace/guijuan_lab/states/gap-inlib-dual/slots/GJ1/a",
+  "started_at": "2026-12-01T23:25:55.629+00:00",
+  "status": "success",
+  "style_results": {
+    "external": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "multi": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "numbering": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "origin": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "original_missing": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    },
+    "single": {
+      "detail": "ok",
+      "missing": [],
+      "roundtrip_ok": true,
+      "supported": true
+    }
+  }
+}

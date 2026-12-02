@@ -1,0 +1,3 @@
+Guijuan reader core, generation 5 in-library build
+receipt contract: guijuan-receipt-v5-inlib
+write scope: in-library returns only; no origin-library field

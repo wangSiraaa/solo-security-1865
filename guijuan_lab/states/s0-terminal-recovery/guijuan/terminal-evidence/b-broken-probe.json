@@ -1,0 +1,22 @@
+{
+  "_bridge": {
+    "recorded_at": "2026-12-01T23:25:55+00:00",
+    "returncode": 2,
+    "stderr_tail": "",
+    "stdout_tail": "{\"status\": \"failed\", \"result\": \"/workspace/guijuan_lab/states/s0-terminal-recovery/guijuan/terminal-evidence/b-broken-probe.json\", \"elapsed_ms\": 4.801}\n",
+    "tag": "b-broken-probe"
+  },
+  "elapsed_ms": 4.801,
+  "error": "SyntaxError: '{' was never closed (receipt_codec.py, line 14)",
+  "finished_at": "2026-12-01T23:25:55.314+00:00",
+  "generation": 5,
+  "package_id": null,
+  "pid": 624,
+  "probe_mode": "trial",
+  "python": "3.11.2",
+  "schema": "guijuan-real-trial-probe/v1",
+  "slot_dir": "/workspace/guijuan_lab/states/s0-terminal-recovery/slots/GJ1/b",
+  "started_at": "2026-12-01T23:25:55.309+00:00",
+  "status": "failed",
+  "traceback_tail": "Traceback (most recent call last):\n  File \"/workspace/guijuan_desk/probe.py\", line 177, in run_probe\n    codec = load_codec(codec_path)\n            ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/guijuan_desk/probe.py\", line 61, in load_codec\n    spec.loader.exec_module(module)  # 语法错误/导入错误会在这里真实抛出\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 936, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1074, in get_code\n  File \"/workspace/guijuan_lab/states/s0-terminal-recovery/slots/GJ1/b/codec/receipt_codec.py\", line 14\n    return {\n           ^\nSyntaxError: '{' was never closed\n"
+}

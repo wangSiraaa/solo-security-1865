@@ -1,0 +1,50 @@
+{
+  "schema": "museum-update-approval/v1",
+  "order_id": "ORD-GJ-G6-001",
+  "generation": 6,
+  "package_version": "6.2.0",
+  "manifest_digest": "sha256:8e3507310be9116ae2df055a2818c5d6f7f977f5b7e11c90271abb45db513ba8",
+  "file_digests": {
+    "system/core.bin": "sha256:3df5b1cf521bfcb0e4835ba97a337d9f7f98d419f6945e5b4c61f8b114ac9e75",
+    "system/selftest.bin": "sha256:2a0494e643458113a35d439f3dd434dc44211d95b2a8aa4b573f03d4fe0222ac",
+    "components/reader.pack": "sha256:b2b6ad2d0a4610267bf6a71793ee799c1ac679cdece4e1cfab5f74e5f5c16bcd",
+    "components/archive-index.pack": "sha256:ba48930cad8c4a11948be2a9d5bc56a619b827f6bbde11e05d6fa0b5420048b5",
+    "components/fonts.pack": "sha256:453618fa339abbe04efce27aac0b4f81e6754549ad741e1caaa5d41e8598ecc7",
+    "codec/receipt_codec.py": "sha256:dadbeeca3c14b54c21a4f4af62bf36941d0d53a654e6b73294475e6dc40e07e2"
+  },
+  "components": [
+    {
+      "name": "core",
+      "path": "system/core.bin",
+      "role": "system"
+    },
+    {
+      "name": "selftest",
+      "path": "system/selftest.bin",
+      "role": "system"
+    },
+    {
+      "name": "reader",
+      "path": "components/reader.pack",
+      "role": "companion"
+    },
+    {
+      "name": "archive-index",
+      "path": "components/archive-index.pack",
+      "role": "companion"
+    },
+    {
+      "name": "fonts",
+      "path": "components/fonts.pack",
+      "role": "companion"
+    },
+    {
+      "name": "receipt-codec",
+      "path": "codec/receipt_codec.py",
+      "role": "receipt-codec"
+    }
+  ],
+  "component_set_digest": "sha256:f3d1deeda340b94e09bdab267790822755fff7a5e9a4b2e9c79ea2ba6e258639",
+  "approved_set_digest": "sha256:219f29cea6f50fddf7d1a06b87e97c1b4843c8897c8358f6b5cf5466b16848eb",
+  "note": "Fictional publisher approval for guijuan desk drill. Digests, not filenames alone, authorize bytes."
+}

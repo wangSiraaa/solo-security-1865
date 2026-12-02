@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-01T13:30:00+00:00",
+  "fallback_sha256": "0f8ce53772de434ea936d8cfbbffbf73f6c81a1d91af821e790ba4746eb9acdb",
+  "items": [
+    {
+      "expected_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+      "ok": true,
+      "readback_fp": "rfp:c52a3e8b8f89f8b8bfe1",
+      "txn_id": "TX-GJ-20261201-0001"
+    }
+  ],
+  "primary_sha256": "7696f50a57b684c38fa5e98c99c873466552d48331b3721158d79403872e063b",
+  "record_count": 1,
+  "schema": "guijuan-dual-consistency/v1",
+  "semantic_fingerprint_matched": true,
+  "strategy": "dual"
+}
